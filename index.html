@@ -41,7 +41,7 @@
         --gold-deep: #82600f;
         --night: #16264d;
         --night-deep: #0e1936;
-        --night-ink: #f3ead2;
+        --night-ink: #ffffff;
         --line: #e3d3ab;
         --card: #fffdf6;
         --shadow: 0 18px 40px rgba(51, 38, 26, 0.16);
@@ -51,14 +51,14 @@
           --cream: #101c3a;
           --cream-soft: #0c1730;
           --paper: #16264d;
-          --ink: #f3ead2;
-          --ink-soft: #d8c9a4;
+          --ink: #ffffff;
+          --ink-soft: #ffffff;
           --gold: #d9ab4a;
           --gold-bright: #e8bf62;
           --gold-deep: #c99a2e;
           --night: #0a1226;
           --night-deep: #060c1c;
-          --night-ink: #f3ead2;
+          --night-ink: #ffffff;
           --line: #33477a;
           --card: #182c57;
           --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
@@ -83,7 +83,7 @@
       }
       img { display: block; max-width: 100%; }
       a { color: var(--gold-deep); }
-      @media (prefers-color-scheme: dark) { a { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { a { color: #ffffff; } }
       .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
       section { scroll-margin-top: 84px; }
 
@@ -101,18 +101,18 @@
       .brand {
         font-family: "Cormorant Garamond", Georgia, serif;
         font-size: 1.55rem; font-weight: 700;
-        color: #fdf6df; text-decoration: none; white-space: nowrap;
+        color: #ffffff; text-decoration: none; white-space: nowrap;
         min-height: 44px; display: inline-flex; align-items: center;
       }
-      .brand span { color: var(--gold-bright); }
+      .brand span { color: #ffffff; }
       .nav-links { display: flex; gap: 0.25rem; flex-wrap: wrap; justify-content: flex-end; }
       .nav-links a {
-        color: #e9dcb8; text-decoration: none;
+        color: #ffffff; text-decoration: none;
         font-size: 1.05rem; padding: 0.55rem 0.8rem;
         min-height: 44px; display: inline-flex; align-items: center;
         border-radius: 6px;
       }
-      .nav-links a:hover { color: #fdf6df; background: rgba(232, 191, 98, 0.14); }
+      .nav-links a:hover { color: #ffffff; background: rgba(232, 191, 98, 0.14); }
 
       /* ---------- Hero ---------- */
       .hero {
@@ -139,20 +139,20 @@
         padding: 3.5rem 0 4rem;
       }
       .hero-inner .hero-owner { margin-top:1rem; font-size:1.05rem; }
-      .hero-owner a { color:var(--gold,#b8860b); font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+      .hero-owner a { color:#ffffff; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
       .hero-hook { margin-left: auto; margin-right: auto; }
       .hero-inner .hero-actions { justify-content: center; }
       .hero-kicker {
         font-size: 0.95rem; letter-spacing: 0.22em; text-transform: uppercase;
-        color: var(--gold-bright); margin: 0 0 0.9rem;
+        color: #ffffff; margin: 0 0 0.9rem;
       }
       .hero h1 {
         font-size: clamp(2.6rem, 6.5vw, 4.4rem);
-        font-weight: 700; color: #fdf6df;
+        font-weight: 700; color: #ffffff;
       }
       .hero-hook {
         margin: 1.3rem 0 0; font-size: 1.3rem; line-height: 1.55;
-        color: #f7efdb; max-width: 32rem;
+        color: #ffffff; max-width: 32rem;
       }
       .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
       .btn {
@@ -170,13 +170,13 @@
       }
       .btn-gold:hover { transform: translateY(-2px); }
       .btn-ghost {
-        border: 1.5px solid var(--gold-bright); color: #f7efdb; background: transparent;
+        border: 1.5px solid var(--gold-bright); color: #ffffff; background: transparent;
       }
       .btn-ghost:hover { transform: translateY(-2px); }
       .btn-outline {
         border: 1.5px solid var(--gold); color: var(--gold-deep); background: transparent;
       }
-      @media (prefers-color-scheme: dark) { .btn-outline { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .btn-outline { color: #ffffff; } }
       .btn-outline:hover { transform: translateY(-2px); }
       .realm-art {
         border-radius: 10px; overflow: hidden; margin: 0;
@@ -184,7 +184,7 @@
       }
       .realm-art img { width: 100%; height: auto; }
       .realm-art figcaption {
-        background: var(--night); color: #d8c9a4;
+        background: var(--night); color: #ffffff;
         font-size: 0.98rem; font-style: italic;
         padding: 0.6rem 1rem; text-align: center;
       }
@@ -226,7 +226,7 @@
         color: var(--gold-deep); font-size: 1.05rem;
         letter-spacing: 0.1em; text-transform: uppercase; margin: 0.5rem 0 1.1rem;
       }
-      @media (prefers-color-scheme: dark) { .featured-meta { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .featured-meta { color: #ffffff; } }
       .featured-copy p { margin: 0 0 1.05rem; }
       .featured-copy p.lede { font-size: 1.3rem; line-height: 1.55; }
       .specs {
@@ -236,7 +236,7 @@
       }
       .specs div { display: flex; flex-direction: column; }
       .specs dt { font-size: 0.85rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-deep); }
-      @media (prefers-color-scheme: dark) { .specs dt { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .specs dt { color: #ffffff; } }
       .specs dd { margin: 0.15rem 0 0; font-size: 1.15rem; font-weight: 600; }
       /* Inside the Book gallery */
       .inside-book { margin-top: 3.5rem; }
@@ -281,7 +281,7 @@
         margin-top: 0.8rem; font-size: 0.92rem; letter-spacing: 0.12em;
         text-transform: uppercase; color: var(--gold-deep);
       }
-      @media (prefers-color-scheme: dark) { .blurbs figcaption { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .blurbs figcaption { color: #ffffff; } }
       .buy-row {
         display: flex; flex-wrap: wrap; align-items: center;
         gap: 1rem 1.4rem; margin-top: 2.2rem;
@@ -303,7 +303,7 @@
         color: var(--gold-deep); border: 1px solid var(--gold);
         border-radius: 999px; padding: 0.2rem 0.8rem; margin-bottom: 1rem;
       }
-      @media (prefers-color-scheme: dark) { .status-badge { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .status-badge { color: #ffffff; } }
       .feature-copy h3 { font-size: clamp(2rem, 4.5vw, 2.8rem); margin-bottom: 0.9rem; }
       .feature-copy p { margin: 0 0 1.05rem; }
       .feature-copy p.lede { font-size: 1.3rem; line-height: 1.55; }
@@ -334,7 +334,7 @@
       }
       .virtue-list strong { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.25rem; }
       .virtue-list span { color: var(--gold-deep); font-weight: 600; }
-      @media (prefers-color-scheme: dark) { .virtue-list span { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .virtue-list span { color: #ffffff; } }
 
       /* Game section */
       .game {
@@ -363,14 +363,14 @@
       }
       .game-art img { width: 100%; height: auto; }
       .game-art figcaption {
-        background: var(--night-deep); color: #d8c9a4;
+        background: var(--night-deep); color: #ffffff;
         font-size: 0.98rem; font-style: italic;
         padding: 0.6rem 1rem; text-align: center;
       }
-      .game-copy .status-badge { color: var(--gold-bright); border-color: var(--gold-bright); }
-      .game-copy h2 { font-size: clamp(2rem, 5vw, 2.9rem); color: #fdf6df; }
-      .game-copy p { color: #e9dcb8; font-size: 1.2rem; margin: 0.9rem 0 0; }
-      .game-copy p.lede { font-size: 1.3rem; line-height: 1.55; color: #f7efdb; }
+      .game-copy .status-badge { color: #ffffff; border-color: var(--gold-bright); }
+      .game-copy h2 { font-size: clamp(2rem, 5vw, 2.9rem); color: #ffffff; }
+      .game-copy p { color: #ffffff; font-size: 1.2rem; margin: 0.9rem 0 0; }
+      .game-copy p.lede { font-size: 1.3rem; line-height: 1.55; color: #ffffff; }
       .game-copy .btn { margin-top: 1.8rem; }
 
       /* About */
@@ -407,7 +407,7 @@
         text-decoration: none; font-weight: 600; font-size: 1.05rem;
         color: var(--gold-deep);
       }
-      @media (prefers-color-scheme: dark) { .social-row a { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .social-row a { color: #ffffff; } }
       .social-row svg { width: 20px; height: 20px; flex: none; }
 
       /* Media & press */
@@ -427,7 +427,7 @@
       .press-facts h3 { font-size: 1.55rem; margin-bottom: 1rem; }
       .press-facts dl { margin: 0; display: grid; gap: 0.75rem; }
       .press-facts dt { font-size: 0.85rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-deep); }
-      @media (prefers-color-scheme: dark) { .press-facts dt { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .press-facts dt { color: #ffffff; } }
       .press-facts dd { margin: 0.1rem 0 0; font-size: 1.15rem; font-weight: 600; }
       .press-facts .btn { margin-top: 1.4rem; }
       .trailer-caption {
@@ -458,7 +458,7 @@
         color: var(--gold-deep); font-size: 0.95rem; font-weight: 600;
         letter-spacing: 0.1em; text-transform: uppercase; margin: 0 0 0.8rem;
       }
-      @media (prefers-color-scheme: dark) { .interview-meta { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .interview-meta { color: #ffffff; } }
       .interview-card p { margin: 0 0 0.6rem; }
       .interview-card p:last-of-type { margin-bottom: 0; }
       .interview-links { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.1rem; }
@@ -469,7 +469,7 @@
         text-decoration: none; font-weight: 600; font-size: 1.05rem;
         color: var(--gold-deep);
       }
-      @media (prefers-color-scheme: dark) { .interview-links a { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .interview-links a { color: #ffffff; } }
       .praise-card {
         max-width: 52rem; margin: 0 auto; text-align: center;
         background: var(--card); border: 1px solid var(--line);
@@ -484,7 +484,7 @@
         margin-top: 0.9rem; font-size: 0.92rem; letter-spacing: 0.12em;
         text-transform: uppercase; color: var(--gold-deep);
       }
-      @media (prefers-color-scheme: dark) { .praise-card figcaption { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .praise-card figcaption { color: #ffffff; } }
       .praise-card .interview-links { justify-content: center; }
       .amazon-reviews { max-width: 52rem; margin: 2.5rem auto 0; }
       .amazon-reviews h4 {
@@ -503,7 +503,7 @@
         margin-top: 0.8rem; font-size: 0.92rem; letter-spacing: 0.12em;
         text-transform: uppercase; color: var(--gold-deep);
       }
-      @media (prefers-color-scheme: dark) { .amazon-card figcaption { color: var(--gold-bright); } }
+      @media (prefers-color-scheme: dark) { .amazon-card figcaption { color: #ffffff; } }
       .amazon-more { text-align: center; margin-top: 1.4rem; }
       .amazon-more .interview-links { justify-content: center; margin-top: 0; }
 
@@ -536,8 +536,8 @@
         pointer-events: none;
       }
       .newsletter-inner { position: relative; max-width: 44rem; margin: 0 auto; text-align: center; }
-      .newsletter h2 { font-size: clamp(2rem, 5vw, 2.9rem); color: #fdf6df; }
-      .newsletter p { color: #e9dcb8; font-size: 1.2rem; margin: 0.9rem 0 0; }
+      .newsletter h2 { font-size: clamp(2rem, 5vw, 2.9rem); color: #ffffff; }
+      .newsletter p { color: #ffffff; font-size: 1.2rem; margin: 0.9rem 0 0; }
       .newsletter-form {
         display: flex; gap: 0.8rem; margin-top: 1.8rem;
         flex-wrap: wrap; justify-content: center;
@@ -553,24 +553,28 @@
         background: rgba(255, 253, 246, 0.96); color: #33261a;
         font-family: "EB Garamond", Georgia, serif; font-size: 1.125rem;
       }
-      .newsletter-note { font-size: 1.02rem !important; color: #cbbd97 !important; margin-top: 1rem !important; }
-      .form-msg { min-height: 1.6em; margin-top: 0.8rem; font-size: 1.05rem; color: #fdf6df; }
+      .newsletter-note { font-size: 1.02rem !important; color: #ffffff !important; margin-top: 1rem !important; }
+      .form-msg { min-height: 1.6em; margin-top: 0.8rem; font-size: 1.05rem; color: #ffffff; }
 
       /* Contact / footer */
       .contact { text-align: center; }
       .contact p { max-width: 40rem; margin: 0 auto 1.6rem; font-size: 1.2rem; line-height: 1.6; }
       .contact h2 { font-size: clamp(2rem, 5vw, 2.9rem); margin-bottom: 1rem; }
       footer {
-        background: var(--night-deep); color: #cbbd97;
+        background: var(--night-deep); color: #ffffff;
         padding: 2.4rem 0; text-align: center; font-size: 1.05rem;
       }
       footer .foot-title {
         font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: 1.55rem; color: #fdf6df; margin: 0 0 0.4rem;
+        font-size: 1.55rem; color: #ffffff; margin: 0 0 0.4rem;
       }
-      footer a { color: var(--gold-bright); display: inline-flex; align-items: center; min-height: 36px; padding: 0.2rem 0.3rem; }
+      footer a { color: #ffffff; display: inline-flex; align-items: center; min-height: 36px; padding: 0.2rem 0.3rem; }
       footer p { margin: 0.3rem 0; }
       .foot-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; justify-content: center; margin-top: 0.6rem; }
+
+      @media (prefers-color-scheme: dark) {
+        .rule::after, .inside-entry blockquote::before, .praise-stars { color: #ffffff; }
+      }
 
       /* ---------- Mobile ---------- */
       @media (max-width: 860px) {
